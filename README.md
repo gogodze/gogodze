@@ -21,7 +21,7 @@ I have over four years of dedicated work with C# and the .NET framework, alongsi
 ## Frameworks and languages: 🔠
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cs,cpp,dotnet,wasm,html,css,tailwind,bootstrap,js,ts,sqlite"/>
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,py,cpp,wasm,js,ts,react,threejs,vite,html,css,tailwind,postgres,sqlite,redis,docker,kubernetes,nginx,linux,git,githubactions,aws,cloudflare&perline=12"/>
   </a>
 </p>
 
